@@ -30,16 +30,16 @@ const devices = [
 ];
 
 const products = [
-  Product('H. Pylori Ag TEST (Hpag)', '25 / TEST - 18 BAG - 450 CARTON', 'assets/images/hpylori_ag.png', 'assets/models/hpylori_ag.glb'),
-  Product('CTNI TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/ctni_orange.png', 'assets/models/ctni.glb'),
-  Product('HCG TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/hcg.png', 'assets/models/hcg.glb'),
-  Product('HBs Ag TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/hbsag.png', 'assets/models/hbsag.glb'),
-  Product('FOB TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/fob.png', 'assets/models/fob.glb'),
-  Product('HIV TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/hiv.png', 'assets/models/hiv.glb'),
-  Product('Multi DRUGS TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/multi_drugs.png', 'assets/models/multi_drugs.glb'),
-  Product('HAV IgG / IgM TEST', '25 / TEST - 18 BAG - 450 CARTON', 'assets/images/hav.png', 'assets/models/hav.glb'),
-  Product('H. Pylori Ab TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/hpylori_ab.png', 'assets/models/hpylori_ab.glb'),
-  Product('HCV TEST', '40 / TEST - 16 BAG - 640 CARTON', 'assets/images/hcv.png', 'assets/models/hcv.glb'),
+  Product('H. Pylori Ag TEST (Hpag)', '25 TESTS / BOX - 18 BOXES / CARTON - 450 TESTS / CARTON', 'assets/images/hpylori_ag.png', 'assets/models/hpylori_ag.glb'),
+  Product('CTNI TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/ctni_orange.png', 'assets/models/ctni.glb'),
+  Product('HCG TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/hcg.png', 'assets/models/hcg.glb'),
+  Product('HBs Ag TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/hbsag.png', 'assets/models/hbsag.glb'),
+  Product('FOB TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/fob.png', 'assets/models/fob.glb'),
+  Product('HIV TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/hiv.png', 'assets/models/hiv.glb'),
+  Product('Multi DRUGS TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/multi_drugs.png', 'assets/models/multi_drugs.glb'),
+  Product('HAV IgG / IgM TEST', '25 TESTS / BOX - 18 BOXES / CARTON - 450 TESTS / CARTON', 'assets/images/hav.png', 'assets/models/hav.glb'),
+  Product('H. Pylori Ab TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/hpylori_ab.png', 'assets/models/hpylori_ab.glb'),
+  Product('HCV TEST', '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', 'assets/images/hcv.png', 'assets/models/hcv.glb'),
 ];
 
 /// المنتجات اللي ليها علبة 3D تفتح (الاسم -> id)

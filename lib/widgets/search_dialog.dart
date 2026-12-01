@@ -30,16 +30,16 @@ class _ProductSearchDialogState extends State<ProductSearchDialog> {
     (name: 'EVO PLUS', spec: 'Blood Glucose Monitoring System • جهاز قياس السكر ثلاثي الأبعاد', type: 'Devices', has3D: true),
     (name: 'EVO STAR', spec: 'Blood Hemoglobin Measuring System • جهاز قياس الهيموجلوبين', type: 'Devices', has3D: true),
     // كواشف التحاليل السريعة (Rapid Test Kits)
-    (name: 'H. Pylori Ag TEST (Hpag)', spec: '25 / TEST - 18 BAG - 450 CARTON • علبة تفاعلية 3D وكاسيت التحليل', type: 'Rapid Tests', has3D: true),
-    (name: 'CTNI TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'HCG TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'HBs Ag TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'FOB TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'HIV TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'Multi DRUGS TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'HAV IgG / IgM TEST', spec: '25 / TEST - 18 BAG - 450 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'H. Pylori Ab TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
-    (name: 'HCV TEST', spec: '40 / TEST - 16 BAG - 640 CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'H. Pylori Ag TEST (Hpag)', spec: '25 TESTS / BOX - 18 BOXES / CARTON - 450 TESTS / CARTON • علبة تفاعلية 3D وكاسيت التحليل', type: 'Rapid Tests', has3D: true),
+    (name: 'CTNI TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'HCG TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'HBs Ag TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'FOB TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'HIV TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'Multi DRUGS TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'HAV IgG / IgM TEST', spec: '25 TESTS / BOX - 18 BOXES / CARTON - 450 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'H. Pylori Ab TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
+    (name: 'HCV TEST', spec: '40 TESTS / BOX - 16 BOXES / CARTON - 640 TESTS / CARTON', type: 'Rapid Tests', has3D: true),
   ];
 
   List<({String name, String spec, String type, bool has3D})> get _filtered {

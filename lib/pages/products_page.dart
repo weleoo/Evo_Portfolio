@@ -41,7 +41,7 @@ class ProductsPage extends StatelessWidget {
               itemCount: products.length,
               gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                 crossAxisCount: cols,
-                mainAxisExtent: mobile ? 78 : 84,
+                mainAxisExtent: mobile ? 88 : 94,
                 crossAxisSpacing: 16,
                 mainAxisSpacing: mobile ? 8 : 10,
               ),
